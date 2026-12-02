@@ -12,3 +12,6 @@
 /* Keep the new forest visible above legacy hero background, below all copy. */
 .hero{isolation:isolate!important}.hero>.rh-hero-photo{z-index:0!important}.hero>.silk-veil{display:none!important}.hero .rh-hero-photo:after{background:linear-gradient(90deg,#170e0870,#180d0759 55%,#1d100d15),linear-gradient(0deg,#1b0c0877,transparent 45%)!important}.hero .hero-copy{position:relative!important;z-index:5!important}
 .rh-portal-pair article>.rh-scene{z-index:0!important}.rh-portal-pair article:after{z-index:1!important;pointer-events:none}.rh-portal-pair article>div:last-child{position:relative;z-index:2!important}
+
+/* Authentic portrait: static subject, subtle animated ocean restricted to background. */
+.rh-nilaya-portrait{position:relative;align-self:center;isolation:isolate;overflow:hidden;margin:0;width:100%;aspect-ratio:3/4;background:#d5d8ce}.rh-nilaya-portrait>img,.rh-nilaya-waves{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:contain;max-width:none;animation:none!important;transform:none!important}.rh-nilaya-waves{pointer-events:none;z-index:1}.rh-about-intro{align-items:center}.rh-nilaya-portrait>img{z-index:0}@media(max-width:700px){.rh-nilaya-portrait{width:100%;aspect-ratio:3/4}}@media(prefers-reduced-motion:reduce){.rh-nilaya-waves{display:none}}
